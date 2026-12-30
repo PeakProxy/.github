@@ -1,4 +1,10 @@
-# PeakProxy open-source tools
+# PeakProxy
+
+[PeakProxy](https://peakproxy.io/) provides residential, ISP, mobile and datacenter proxies for browsers and scripts. Use HTTP or SOCKS5 to test regional content, check prices or verify ads.
+
+[First connection](https://docs.peakproxy.io/quickstart) · [Network coverage](https://peakproxy.io/locations) · [API documentation](https://docs.peakproxy.io/)
+
+## Open-source tools
 
 Use a [tool online](https://peakproxy.io/tools) or open its repository for local setup, examples and tests.
 
@@ -13,4 +19,4 @@ Use a [tool online](https://peakproxy.io/tools) or open its repository for local
 | [json-formatter](https://github.com/PeakProxy/json-formatter) | [JSON Formatter & Validator](https://peakproxy.io/tools/json-formatter) |
 | [proxy-planner](https://github.com/PeakProxy/proxy-planner) | [Plan Finder](https://peakproxy.io/plan-finder) · [Bandwidth Calculator](https://peakproxy.io/bandwidth-calculator) · [Proxy Cost Comparator](https://peakproxy.io/tools/proxy-cost-comparator) |
 
-[Hourly proxy downloads](https://github.com/PeakProxy/proxy-list/releases/tag/current) · [Documentation](https://docs.peakproxy.io/) · [PeakProxy](https://peakproxy.io/)
+[Hourly proxy downloads](https://github.com/PeakProxy/proxy-list/releases/tag/current) · [Service status](https://status.peakproxy.io/) · [Help center](https://peakproxy.io/help)
