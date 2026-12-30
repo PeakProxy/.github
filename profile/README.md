@@ -10,6 +10,7 @@ Use a [tool online](https://peakproxy.io/tools) or open its repository for local
 | [network-inspector](https://github.com/PeakProxy/network-inspector) | [What's My IP](https://peakproxy.io/tools/whats-my-ip) · [Browser Fingerprint Analyzer](https://peakproxy.io/tools/browser-fingerprint) · [HTTP Header Inspector](https://peakproxy.io/tools/http-header-inspector) · [DNS & RDAP IP Lookup](https://peakproxy.io/tools/dns-rdap-lookup) |
 | [cidr-calculator](https://github.com/PeakProxy/cidr-calculator) | [CIDR & Subnet Calculator](https://peakproxy.io/tools/cidr-subnet-calculator) |
 | [robots-txt-tester](https://github.com/PeakProxy/robots-txt-tester) | [robots.txt Rule Tester](https://peakproxy.io/tools/robots-txt-tester) |
+| [json-formatter](https://github.com/PeakProxy/json-formatter) | [JSON Formatter & Validator](https://peakproxy.io/tools/json-formatter) |
 | [proxy-planner](https://github.com/PeakProxy/proxy-planner) | [Plan Finder](https://peakproxy.io/plan-finder) · [Bandwidth Calculator](https://peakproxy.io/bandwidth-calculator) · [Proxy Cost Comparator](https://peakproxy.io/tools/proxy-cost-comparator) |
 
 [Hourly proxy downloads](https://github.com/PeakProxy/proxy-list/releases/tag/current) · [Documentation](https://docs.peakproxy.io/) · [PeakProxy](https://peakproxy.io/)
